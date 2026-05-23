@@ -1,0 +1,17 @@
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\bin\Debug\net8.0\SmartNotes.Infra.deps.json
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\bin\Debug\net8.0\SmartNotes.Infra.runtimeconfig.json
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\bin\Debug\net8.0\SmartNotes.Infra.dll
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\bin\Debug\net8.0\SmartNotes.Infra.pdb
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\bin\Debug\net8.0\SmartNotes.Core.dll
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\bin\Debug\net8.0\SmartNotes.Core.pdb
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\obj\Debug\net8.0\SmartNotes.Infra.csproj.AssemblyReference.cache
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\obj\Debug\net8.0\SmartNotes.Infra.GeneratedMSBuildEditorConfig.editorconfig
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\obj\Debug\net8.0\SmartNotes.Infra.AssemblyInfoInputs.cache
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\obj\Debug\net8.0\SmartNotes.Infra.AssemblyInfo.cs
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\obj\Debug\net8.0\SmartNotes.Infra.csproj.CoreCompileInputs.cache
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\obj\Debug\net8.0\SmartNot.24CF00DC.Up2Date
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\obj\Debug\net8.0\SmartNotes.Infra.dll
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\obj\Debug\net8.0\refint\SmartNotes.Infra.dll
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\obj\Debug\net8.0\SmartNotes.Infra.pdb
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\obj\Debug\net8.0\SmartNotes.Infra.genruntimeconfig.cache
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Infra\obj\Debug\net8.0\ref\SmartNotes.Infra.dll

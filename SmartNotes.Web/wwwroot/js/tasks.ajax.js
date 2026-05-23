@@ -1,0 +1,1 @@
+/* intentionally empty — all AJAX logic is inline in Index.cshtml <script> block */

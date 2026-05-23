@@ -1,0 +1,11 @@
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Core\bin\Release\net8.0\SmartNotes.Core.deps.json
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Core\bin\Release\net8.0\SmartNotes.Core.dll
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Core\bin\Release\net8.0\SmartNotes.Core.pdb
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Core\obj\Release\net8.0\SmartNotes.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Core\obj\Release\net8.0\SmartNotes.Core.AssemblyInfoInputs.cache
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Core\obj\Release\net8.0\SmartNotes.Core.AssemblyInfo.cs
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Core\obj\Release\net8.0\SmartNotes.Core.csproj.CoreCompileInputs.cache
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Core\obj\Release\net8.0\SmartNotes.Core.dll
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Core\obj\Release\net8.0\refint\SmartNotes.Core.dll
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Core\obj\Release\net8.0\SmartNotes.Core.pdb
+E:\Software Engineer\Program\C# Program\WedApplication\SmartNotes\SmartNotes.Core\obj\Release\net8.0\ref\SmartNotes.Core.dll
